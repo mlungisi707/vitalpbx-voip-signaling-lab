@@ -1,0 +1,33 @@
+# VitalPBX VoIP Lab - commands used
+# No passwords or extension secrets are stored in this repository.
+
+# --- On the Debian 12 VM (console, as root) ---
+
+# Check the OS version (VitalPBX 4.5 needs Debian 12)
+cat /etc/os-release
+
+# Download, unlock and run the official VitalPBX installer
+wget https://repo.vitalpbx.com/vitalpbx/v4.5/pbx_installer.sh
+chmod +x pbx_installer.sh
+./pbx_installer.sh
+
+# --- DNS check used while troubleshooting the installer ---
+ping -c 2 raw.githubusercontent.com
+nslookup raw.githubusercontent.com
+
+# --- Asterisk CLI ---
+# Open the Asterisk CLI
+asterisk -rvvvvv
+
+# Inside the Asterisk CLI: show registered PJSIP contacts
+# (extension 102 showed Unavail with transport=TCP before the fix)
+pjsip show contacts
+
+# Inside the Asterisk CLI: list stored registrations
+database show registrar/contact
+
+# Inside the Asterisk CLI: remove a stale registration (use the key from the list above)
+database del registrar/contact <key>
+
+# --- Wireshark display filter (on the Windows laptop) ---
+sip || rtp

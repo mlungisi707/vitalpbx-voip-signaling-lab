@@ -253,6 +253,10 @@ vitalpbx-voip-signaling-lab/
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:BE185D,100:F97316&height=120&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=22&fontColor=ffffff)
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:F57C00,100:AD1457&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20VitalPBX%20VoIP%20Signaling%20Lab&descSize=14&descAlignY=78)
+
+</div>
 
 </div>
